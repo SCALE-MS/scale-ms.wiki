@@ -1,6 +1,6 @@
 * [[Home|home]]
 * [[Meetings|meetings]]
-* [[Actions|https://github.com/radical-collaboration/hpc-workflows/issues]]
+* [[Actions|https://github.com/radical-collaboration/SCALE-MS/issues]]
 * [[Boulder|Bouler Activity]]
 * [[Penn State|Penn State Activity]]
 * [[Rutgers|Rutgers Activity]]
