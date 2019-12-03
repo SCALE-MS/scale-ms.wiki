@@ -10,3 +10,6 @@ Papers:
 * [[Group publications|Group Publications]]
 * [[Domain scientist publications| Science Publications]]
 * [[NSF Reports|Reports]]
+
+Mailing list:
+* https://groups.google.com/forum/#!forum/scale-ms
