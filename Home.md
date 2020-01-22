@@ -17,3 +17,6 @@ Google Docs:
 
 Mailing list:
 * https://groups.google.com/forum/#!forum/scale-ms
+
+Generated documentation:
+* https://scale-ms.readthedocs.io/en/latest/
