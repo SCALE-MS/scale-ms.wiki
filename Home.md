@@ -14,6 +14,7 @@ Papers:
 Google Docs:
 * [[Response to the request for more information at grant award time|https://docs.google.com/document/d/1z6HR_uw3Fx4VwWkBmoNBW3aCrAvMP-HS9gxgH9YD35c/edit?usp=sharing]] 
 * [[Existing software in the same ecosystem as SCALE-MS|https://docs.google.com/document/d/1ffgoB3rG5qZUV3kPIbuuBgCdnSYXIvWAxA8r4Tcdauo/edit?usp=sharing]]
+* [[BMS Adaptive Algorithms | https://docs.google.com/document/d/1QRUMdk4eU4WnxnphMBmP3T6DJ9Yswp6YBaYBSQLQTSY/edit ]]
 
 Mailing list:
 * https://groups.google.com/forum/#!forum/scale-ms
