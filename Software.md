@@ -27,3 +27,8 @@
 * Develop some work flow scripts with/for early adopters.
 * subprocess / cli tool wrapper.
 * work flow state management.
+
+## Licensing
+
+* New software products are to be licensed under LGPL2.
+* API specifications are to be released under MIT license to permit alternative implementations.
