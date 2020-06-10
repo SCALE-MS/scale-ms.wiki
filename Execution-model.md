@@ -6,9 +6,16 @@
 
 ## resource dispatching and management
 
+Execution environment bootstrapping and provisioning:
+
+* https://github.com/SCALE-MS/scale-ms/issues/43
+*
+
 # Run time scenarios
 
 Not all scenarios will be supported, but it is useful to enumerate the capabilities and assumptions of third-party tools that will be executed in work loads. For simplicity, we are currently assuming that we will manage computing resources in integer quantities of nodes.
+
+*To do: merge with* [[RunTime]]
 
 ## Multi-processing
 
