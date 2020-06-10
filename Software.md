@@ -25,8 +25,8 @@
 
 * Unify syntax for known work flows.
 * Develop some work flow scripts with/for early adopters.
-* subprocess / cli tool wrapper.
-* work flow state management.
+* [[exec]]: subprocess / cli tool wrapper.
+* [[workflow metadata]]: work flow state management.
 
 ## Licensing
 
