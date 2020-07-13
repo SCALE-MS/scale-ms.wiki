@@ -1,5 +1,15 @@
 # User interface
 
+## Invocation
+
+We anticipate that scalems client scripts will be invoked at a slightly higher level of execution abstraction than in the gmxapi approach. Users will be assumed to be `import`ing the `scalems` package and manipulating workflow specifications from a single Python interpreter process prior to configuring any parallel resources.
+
+For instance, instead of running `mpiexec -N $NNODES python -m mpi4py my_gmxapi_script.py` in an HPC job script, a user will run `python my_scalems_script.py`, and the configured Execution Context or ResourceConfig will manage configuration and acquisition of computing resources.
+
+In the case of a Context based on RADICAL Pilot, the RP layer will expect to acquire HPC resources by launching and managing pilot jobs on its own, so it seems likely that the user will not directly launch an HPC job at all, and the client package does not need to consider the possibility that it is in a preexisting MPI environment when imported by a user, but these details will need further investigation and codification.
+
+Reference https://github.com/SCALE-MS/scale-ms/issues/42
+
 ## Command / input multiplicity
 
 A core feature of the Python scripting interface is to gracefully handle arrays (or sets) of work units performing similar tasks with different inputs.
