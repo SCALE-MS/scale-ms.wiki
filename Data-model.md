@@ -1,5 +1,7 @@
 # SCALE-MS data model
 
+Tracked issue: https://github.com/SCALE-MS/scale-ms/issues/33
+
 ## opaque resources and modular typing
 
 ## futures
