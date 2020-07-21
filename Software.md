@@ -18,7 +18,7 @@
 
 ### Case studies
 
-* [[EnsembleMD Tool Kit | EMDTK]]: lessons learned, and goals for a replacement framework.
+* [[Ensemble Tool Kit | EnTK]]: lessons learned, and goals for a replacement framework.
 * [[gmxapi]]: separating the GROMACS-centric parts from the generic ensemble data flow functionality.
 
 ### Active efforts
