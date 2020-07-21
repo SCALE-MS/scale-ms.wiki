@@ -32,6 +32,12 @@ UVa drafted a software requirements specification for a framework to support opt
 * Develop some work flow scripts with/for early adopters. issue https://github.com/SCALE-MS/scale-ms/issues/29
 * [[exec]]: subprocess / cli tool wrapper.
 * [[workflow metadata]]: work flow state management.
+* TODO: Describe / curate the following:
+    * https://github.com/SCALE-MS/scale-ms/issues/33
+    * https://github.com/SCALE-MS/scale-ms/issues/38
+    * https://github.com/SCALE-MS/scale-ms/issues/53
+    * https://github.com/SCALE-MS/scale-ms/issues/54
+    * https://github.com/SCALE-MS/scale-ms/issues/55
 
 ## Licensing
 
