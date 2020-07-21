@@ -25,8 +25,11 @@ UVa drafted a software requirements specification for a framework to support opt
 
 ### Active efforts
 
-* Unify syntax for known work flows.
-* Develop some work flow scripts with/for early adopters.
+* Unify syntax for known work flows. See, for example,
+    * issue https://github.com/SCALE-MS/scale-ms/issues/7
+    * pull requests https://github.com/SCALE-MS/scale-ms/pull/45
+    * pull requests https://github.com/SCALE-MS/scale-ms/pull/46
+* Develop some work flow scripts with/for early adopters. issue https://github.com/SCALE-MS/scale-ms/issues/29
 * [[exec]]: subprocess / cli tool wrapper.
 * [[workflow metadata]]: work flow state management.
 
