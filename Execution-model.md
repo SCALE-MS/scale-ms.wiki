@@ -42,6 +42,10 @@ We cannot generally rely on work load uniformity for task management optimizatio
 
 Some core graph operations can and should be optimized in terms of the run time framework. We need to specify things like *scalems.reduce*, `scatter`, `map`, and `gather` to be implemented specifically in terms of RP, and possibly multiple ways, such as inside vs. outside the context of the TaskOverlay Master.
 
+### Bootstrapping
+
+See discussion at https://github.com/SCALE-MS/scale-ms/issues/43
+
 ## resource dispatching and management
 
 Execution environment bootstrapping and provisioning:
