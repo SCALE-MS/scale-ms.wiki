@@ -1,5 +1,7 @@
 # SCALE-MS Software: design and discussion
 
+_wiki hint: see [[UML]] notes_
+
 ## Design
 
 * [[User Interface]]
