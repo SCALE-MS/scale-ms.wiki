@@ -1,5 +1,7 @@
 # User interface
 
+See also [[Installation and Set-up]]
+
 ## Invocation
 
 We anticipate that scalems client scripts will be invoked at a slightly higher level of execution abstraction than in the gmxapi approach. Users will be assumed to be `import`ing the `scalems` package and manipulating workflow specifications from a single Python interpreter process prior to configuring any parallel resources.
