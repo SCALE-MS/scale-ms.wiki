@@ -29,3 +29,12 @@ The `format` function for a `scalems.Text` object necessarily has input of type 
 Example: https://github.com/SCALE-MS/scale-ms/pull/24/files#diff-f87e0bc71b7e6ef1934c7bbf474febf3R42 consumed at https://github.com/SCALE-MS/scale-ms/pull/24/files#diff-f87e0bc71b7e6ef1934c7bbf474febf3R59
 
 Also Ref https://github.com/SCALE-MS/scale-ms/issues/14 and https://github.com/SCALE-MS/scale-ms/issues/33 
+
+## Scripting
+
+Initially, we are demonstrating the following key functionalities.
+
+* Scripting interface is uncoupled from execution mechanism. See [[Invocation]]
+* Outputs of commands can be used as inputs to other commands. (SCALE-MS manages data flow dependencies.) See [[Chaining Commands]].
+* Arrays of commands or data can be treated as arrays at the scripting interface. (SCALE-MS manages workflow graph topology and work/data decomposition so that users can express large workflows or data sets even though they cannot be entirely co-local.) See [[Ensemble Workflow]].
+* Workflow graphs can be extended at run time, allowing iterative and conditional execution. See [[Dynamic Commands]].
