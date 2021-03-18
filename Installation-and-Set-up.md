@@ -27,3 +27,7 @@ The `RADICAL_PILOT_DBURL` environment variable must be defined, and must point t
 ## Connection requirements
 
 RADICAL Pilot establishes ssh connections to execution *resources* to operate. The resources are named in JSON files embedded in the RP package or discovered in `$HOME/.radical/pilot/configs/resource_<base>.json` files. Resource names look like `<base>.<name>`, where `<base>` is the filename component and `<name>` is one of the keys in the JSON file. The `<name>['ssh']` member of the dictionary loaded from such a file defines a `job_manager_endpoint`, which must be reachable by ssh without interaction. This means either a key with an empty passphrase or an active ssh-agent with an appropriate key added before launching the script. 
+
+## Next
+
+See [[Invocation]]
