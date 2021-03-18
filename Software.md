@@ -40,6 +40,7 @@ UVa drafted a software requirements specification for a framework to support opt
     * https://github.com/SCALE-MS/scale-ms/issues/53
     * https://github.com/SCALE-MS/scale-ms/issues/54
     * https://github.com/SCALE-MS/scale-ms/issues/55
+* Demo functionality is described at [[User-Interface#scripting]] with links to more detail on individual functional areas.
 
 ## Licensing
 
