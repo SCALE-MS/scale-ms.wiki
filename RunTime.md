@@ -2,6 +2,9 @@
 
 Notes and references for informal discussions on the run time software stack.
 
+This is a discussion of the software a few layers below the discussion at [[Invocation]],
+but is related to the execution dispatching mechanisms and functional requirements discussed there.
+
 ## gmxapi and RADICAL
 
 Compare the abstractions and control flow of computing resource management and
