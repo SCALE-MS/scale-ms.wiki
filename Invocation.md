@@ -8,10 +8,10 @@ Example:
 
     python -m scalems.local examples/basic/echo.py hi there
 
-See https://github.com/SCALE-MS/scale-ms/blob/examples/examples/basic/echo.py
+See https://github.com/SCALE-MS/scale-ms/blob/master/examples/basic/echo.py
 
 This mode of invocation allows scripts to be written without knowledge of how they will be executed, but requires package infrastructure to provide necessary tools to script authors.
 
 Users always have the option of interacting more directly with the framework, and may need to while the package is being further developed.
 
-See https://github.com/SCALE-MS/scale-ms/blob/examples/examples/basic/echo_detail.py
+See https://github.com/SCALE-MS/scale-ms/blob/master/examples/basic/echo_detail.py
