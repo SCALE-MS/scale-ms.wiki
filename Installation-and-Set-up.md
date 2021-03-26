@@ -28,7 +28,10 @@ The `RADICAL_PILOT_DBURL` environment variable must be defined, and must point t
 
 ### Python virtual environments.
 
-RP bootstraps a `$HOME/radical.pilot.sandbox/ve.local.docker.1.x.y` virtual environment that it will use for the Pilot, which is supplemented by packages installed in `$HOME/radical.pilot.sandbox/rp.session.`_uid_`/pilot.0000/rp_install`. *Note: MEI still having trouble getting the venv to be activated during RP execution over ssh. There may be further assumptions about the `ssh_config`?*
+If the resource config has `virtenv_mode=create` then
+RP bootstraps a `$HOME/radical.pilot.sandbox/ve.local.docker.1.x.y` virtual environment that it will use for the Pilot, which is supplemented by packages installed in `$HOME/radical.pilot.sandbox/rp.session.`_uid_`/pilot.0000/rp_install`. *Note: MEI still having trouble getting the venv to be activated during RP execution over ssh. There may be further assumptions about the `ssh_config`? See also https://github.com/radical-cybertools/radical.pilot/issues/2347*
+
+Alternatively, if `virtenv_mode=use` causes the Pilot to run in the venv at the path given by the `virtenv` parameter, and `rp_version=installed` causes an assumption that RP is already installed there. For `access_schema=local`, `ve_mode=local` causes the Pilot to run in the same venv as the client.
 
 RP Tasks can generally be run in a specific venv (prepared statically before launch) by including a `. path/to/venv/bin/activate` line in the Task `pre_exec` list. (Note that the Task itself is bootstrapped by RP scripts running in the environment of the agent process.)
 
