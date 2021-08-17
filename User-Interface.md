@@ -56,6 +56,8 @@ These are presumably not core `scalems` options (at least not global runtime opt
 * `--pre ". /.../GMXRC"`:
   For RP, `pre_exec` is at the level of the Task description and so must be part of the client expression of the Task. Note, though, that some users prefer to add configuration details like this to the `activate` script for their Python virtual environment (see, for instance, the "Virtual environment" section of the [LAMMPS docs](https://docs.lammps.org/Python_install.html#installing-the-lammps-python-module-and-shared-library))
 
+More discussion on task software dependencies is at [issue 141](https://github.com/SCALE-MS/scale-ms/issues/141)
+
 #### scalems.radical [options](https://scale-ms.readthedocs.io/en/latest/invocation.html#scalems-radical).
 
 * `--resource`: Currently provided by `scalems.radical` with RP resource name semantics. (E.g. `tacc.frontera`)
