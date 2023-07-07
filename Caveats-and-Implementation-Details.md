@@ -1,5 +1,3 @@
-# Caveats and Implementation Details
-
 scalems+RP design notes
 
 ## Thread primacy
