@@ -7,6 +7,7 @@ _wiki hint: see [[UML]] notes_
 * [[User Interface]]
 * [[Data model]]
 * [[Execution model]]
+* [[Caveats and Implementation Details]]
 
 UVa drafted a software requirements specification for a framework to support optimized dispatching and execution of data flow scripting which is still considered reasonably correct, but not necessarily useful. See https://scale-ms.readthedocs.io/en/scale-ms-11/dataflow.html#software-requirements-specification for formatted content or https://github.com/SCALE-MS/scale-ms/pull/20 for PR history.
 
