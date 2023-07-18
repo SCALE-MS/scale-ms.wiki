@@ -22,3 +22,6 @@ Mailing list:
 Software:
 * [[Design and development | Software]]
 * [Generated documentation](https://scale-ms.readthedocs.io/en/latest/)
+
+Work plans:
+* [[scalems 0.1]]
